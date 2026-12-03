@@ -121,6 +121,17 @@
     - sigmanificient@gmail.com
   licenses:
     - MIT
+- repo: nix_stable_26_11
+  srcname: toolong
+  visiblename: toolong
+  version: 1.5.0
+  origversion: null
+  status: newest
+  summary: Terminal application to view, tail, merge, and search log files (plus JSONL)
+  maintainers:
+    - sigmanificient@gmail.com
+  licenses:
+    - MIT
 - repo: nix_unstable
   srcname: toolong
   visiblename: toolong
