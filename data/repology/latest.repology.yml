@@ -182,3 +182,15 @@
     - daniel@debian.org
   categories:
     - universe/utils
+- repo: vaur
+  srcname: toolong
+  binname: toolong
+  visiblename: toolong
+  version: 1.5.0
+  origversion: 1.5.0-1
+  status: newest
+  summary: A terminal log file viewer / tailer / analyzer
+  maintainers:
+    - dominiquini@aur
+  licenses:
+    - MIT
